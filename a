@@ -1,0 +1,1669 @@
+[33mcommit 7f888614fb3e8ad7cf8755939dcd6a5857fabdb8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Ahmed Raza <230958@austd.com>
+Date:   Sun Sep 21 23:49:20 2025 -0700
+
+    Chnages index name and deleted and restored as well
+
+[1mdiff --git a/index.html b/indy.html[m
+[1msimilarity index 98%[m
+[1mrename from index.html[m
+[1mrename to indy.html[m
+[1mindex 4406035..27b36f3 100644[m
+[1m--- a/index.html[m
+[1m+++ b/indy.html[m
+[36m@@ -266,7 +266,6 @@[m
+                 <a href="#terms">Terms of Service</a>[m
+                 <a href="#careers">Careers</a>[m
+             </div>[m
+[31m-            <p class="copyright">© 2025 ELECTRIC XTRA. All rights reserved. Building tomorrow, today. | Design: <a href="https://templatemo.com" target="_blank" rel="nofollow noopener">TemplateMo</a></p>[m
+         </div>[m
+     </footer>[m
+ <script src="templatemo-electric-scripts.js"></script>[m
+
+[33mcommit 5ea37101eb03636af37abc97d4079521a0073bec[m
+Author: Ahmed Raza <230958@austd.com>
+Date:   Sun Sep 21 23:37:56 2025 -0700
+
+    This is my first time commiting on Git CMD
+
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mnew file mode 100644[m
+[1mindex 0000000..e69de29[m
+[1mdiff --git a/index.html b/index.html[m
+[1mnew file mode 100644[m
+[1mindex 0000000..4406035[m
+[1m--- /dev/null[m
+[1m+++ b/index.html[m
+[36m@@ -0,0 +1,274 @@[m
+[32m+[m[32m<!DOCTYPE html>[m
+[32m+[m[32m<html lang="en">[m
+[32m+[m[32m<head>[m
+[32m+[m[32m    <meta charset="UTF-8">[m
+[32m+[m[32m    <meta name="viewport" content="width=device-width, initial-scale=1.0">[m
+[32m+[m[32m    <title>Cyberpunk Landing Page by Ahmed</title>[m
+[32m+[m[32m    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">[m
+[32m+[m[32m    <link href="templatemo-electric-xtra.css" rel="stylesheet">[m
+[32m+[m[32m</head>[m
+[32m+[m
+[32m+[m
+[32m+[m
+[32m+[m[32m<body>[m
+[32m+[m[32m    <!-- Animated Grid Background -->[m
+[32m+[m[32m    <div class="grid-bg"></div>[m
+[32m+[m[32m    <div class="gradient-overlay"></div>[m
+[32m+[m[32m    <div class="scanlines"></div>[m
+[32m+[m
+[32m+[m[32m    <!-- Animated Shapes -->[m
+[32m+[m[32m    <div class="shapes-container">[m
+[32m+[m[32m        <div class="shape shape-circle"></div>[m
+[32m+[m[32m        <div class="shape shape-triangle"></div>[m
+[32m+[m[32m        <div class="shape shape-square"></div>[m
+[32m+[m[32m    </div>[m
+[32m+[m
+[32m+[m[32m    <!-- Floating Particles -->[m
+[32m+[m[32m    <div id="particles"></div>[m
+[32m+[m
+[32m+[m[32m    <!-- Navigation -->[m
+[32m+[m[32m    <nav id="navbar">[m
+[32m+[m[32m        <div class="nav-container">[m
+[32m+[m[32m            <a href="#home" class="logo-link">[m
+[32m+[m[32m                <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">[m
+[32m+[m[32m                    <defs>[m
+[32m+[m[32m                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">[m
+[32m+[m[32m                            <stop offset="0%" style="stop-color:#FF5E00;stop-opacity:1" />[m
+[32m+[m[32m                            <stop offset="100%" style="stop-color:#00B2FF;stop-opacity:1" />[m
+[32m+[m[32m                        </linearGradient>[m
+[32m+[m[32m                    </defs>[m
+[32m+[m[32m                    <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>[m
+[32m+[m[32m                    <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" fill="url(#logoGradient)" opacity="0.3"/>[m
+[32m+[m[32m                    <circle cx="20" cy="20" r="3" fill="url(#logoGradient)"/>[m
+[32m+[m[32m                </svg>[m
+[32m+[m[32m                <span class="logo-text">ELECTRIC XTRA</span>[m
+[32m+[m[32m            </a>[m
+[32m+[m[32m            <ul class="nav-links" id="navLinks">[m
+[32m+[m[32m                <li><a href="#home" class="nav-link">Home</a></li>[m
+[32m+[m[32m                <li><a href="#features" class="nav-link">Features</a></li>[m
+[32m+[m[32m                <li><a href="#about" class="nav-link">About</a></li>[m
+[32m+[m[32m                <li><a href="#contact" class="nav-link">Contact</a></li>[m
+[32m+[m[32m            </ul>[m
+[32m+[m[32m            <div class="menu-toggle" id="menuToggle">[m
+[32m+[m[32m                <span></span>[m
+[32m+[m[32m                <span></span>[m
+[32m+[m[32m                <span></span>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m    </nav>[m
+[32m+[m
+[32m+[m[32m    <!-- Hero Section -->[m
+[32m+[m[32m    <section class="hero" id="home">[m
+[32m+[m[32m        <div class="hero-content">[m
+[32m+[m[32m            <div class="text-rotator">[m
+[32m+[m[32m                <div class="text-set active">[m
+[32m+[m[32m                    <h1 class="glitch-text" data-text="FUTURE IS NOW">FUTURE IS NOW</h1>[m
+[32m+[m[32m                    <p class="subtitle">Enter the next dimension of digital innovation</p>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="text-set">[m
+[32m+[m[32m                    <h1 class="glitch-text" data-text="BEYOND LIMITS">BEYOND LIMITS</h1>[m
+[32m+[m[32m                    <p class="subtitle">Where technology meets infinite possibilities</p>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="text-set">[m
+[32m+[m[32m                    <h1 class="glitch-text" data-text="ELECTRIC DREAMS">ELECTRIC DREAMS</h1>[m
+[32m+[m[32m                    <p class="subtitle">Powering tomorrow's digital revolution today</p>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m        <div class="cta-container">[m
+[32m+[m[32m            <a href="#features" class="cta-button cta-primary">Get Started</a>[m
+[32m+[m[32m            <a href="#about" class="cta-button cta-secondary">Learn More</a>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m    </section>[m
+[32m+[m
+[32m+[m[32m    <!-- Features Section with Tabs -->[m
+[32m+[m[32m    <section class="features" id="features">[m
+[32m+[m[32m        <h2 class="section-title">Core Features</h2>[m
+[32m+[m[32m        <div class="features-container">[m
+[32m+[m[32m            <div class="feature-tabs">[m
+[32m+[m[32m                <div class="tab-item active" data-tab="performance">[m
+[32m+[m[32m                    <span class="tab-icon">⚡</span>[m
+[32m+[m[32m                    <span>Performance</span>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="tab-item" data-tab="security">[m
+[32m+[m[32m                    <span class="tab-icon">🔒</span>[m
+[32m+[m[32m                    <span>Security</span>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="tab-item" data-tab="network">[m
+[32m+[m[32m                    <span class="tab-icon">🌐</span>[m
+[32m+[m[32m                    <span>Network</span>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="tab-item" data-tab="analytics">[m
+[32m+[m[32m                    <span class="tab-icon">📊</span>[m
+[32m+[m[32m                    <span>Analytics</span>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="tab-item" data-tab="integration">[m
+[32m+[m[32m                    <span class="tab-icon">🔧</span>[m
+[32m+[m[32m                    <span>Integration</span>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m            <div class="feature-content">[m
+[32m+[m[32m                <div class="content-panel active" id="performance">[m
+[32m+[m[32m                    <h3>Lightning Fast Performance</h3>[m
+[32m+[m[32m                    <p>Experience unprecedented speed with our quantum-powered infrastructure. Built on cutting-edge technology that delivers results at the speed of thought. Electric Xtra CSS template is brought to you by TemplateMo website.</p>[m
+[32m+[m[32m                    <ul class="feature-list">[m
+[32m+[m[32m                        <li>Sub-millisecond response times</li>[m
+[32m+[m[32m                        <li>99.99% uptime guarantee</li>[m
+[32m+[m[32m                        <li>Automatic scaling based on demand</li>[m
+[32m+[m[32m                        <li>Real-time data synchronization</li>[m
+[32m+[m[32m                    </ul>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="content-panel" id="security">[m
+[32m+[m[32m                    <h3>Military-Grade Security</h3>[m
+[32m+[m[32m                    <p>Your data is protected by the most advanced encryption protocols available. Multi-layered security ensures complete protection against cyber threats. You may tell your friends about TemplateMo free css website and how easy it is.</p>[m
+[32m+[m[32m                    <ul class="feature-list">[m
+[32m+[m[32m                        <li>256-bit AES encryption</li>[m
+[32m+[m[32m                        <li>Biometric authentication</li>[m
+[32m+[m[32m                        <li>Zero-knowledge architecture</li>[m
+[32m+[m[32m                        <li>Real-time threat detection</li>[m
+[32m+[m[32m                        <li>Automated security updates</li>[m
+[32m+[m[32m                    </ul>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="content-panel" id="network">[m
+[32m+[m[32m                    <h3>Global Neural Network</h3>[m
+[32m+[m[32m                    <p>Connect to our worldwide infrastructure that spans across continents. Seamless integration with existing systems and future-proof architecture.</p>[m
+[32m+[m[32m                    <ul class="feature-list">[m
+[32m+[m[32m                        <li>200+ global data centers</li>[m
+[32m+[m[32m                        <li>Intelligent routing algorithms</li>[m
+[32m+[m[32m                        <li>Cross-platform compatibility</li>[m
+[32m+[m[32m                        <li>5G and satellite connectivity</li>[m
+[32m+[m[32m                        <li>Decentralized architecture</li>[m
+[32m+[m[32m                    </ul>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="content-panel" id="analytics">[m
+[32m+[m[32m                    <h3>Advanced Analytics</h3>[m
+[32m+[m[32m                    <p>Harness the power of AI-driven insights to make data-driven decisions. Real-time analytics and predictive modeling at your fingertips.</p>[m
+[32m+[m[32m                    <ul class="feature-list">[m
+[32m+[m[32m                        <li>Machine learning algorithms</li>[m
+[32m+[m[32m                        <li>Predictive analytics</li>[m
+[32m+[m[32m                        <li>Custom dashboard creation</li>[m
+[32m+[m[32m                        <li>Real-time data visualization</li>[m
+[32m+[m[32m                        <li>Automated reporting</li>[m
+[32m+[m[32m                    </ul>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="content-panel" id="integration">[m
+[32m+[m[32m                    <h3>Seamless Integration</h3>[m
+[32m+[m[32m                    <p>Connect with thousands of apps and services through our universal API. Built to work with your existing tools and workflows.</p>[m
+[32m+[m[32m                    <ul class="feature-list">[m
+[32m+[m[32m                        <li>RESTful API architecture</li>[m
+[32m+[m[32m                        <li>WebSocket support</li>[m
+[32m+[m[32m                        <li>SDK for major platforms</li>[m
+[32m+[m[32m                        <li>One-click integrations</li>[m
+[32m+[m[32m                        <li>Custom webhook support</li>[m
+[32m+[m[32m                    </ul>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m    </section>[m
+[32m+[m
+[32m+[m[32m    <!-- About Section -->[m
+[32m+[m[32m    <section class="about" id="about">[m
+[32m+[m[32m        <h2 class="section-title">About Electric Xtra</h2>[m
+[32m+[m[32m        <div class="about-content">[m
+[32m+[m[32m            <div class="about-text">[m
+[32m+[m[32m                <h2>Pioneering the Digital Frontier</h2>[m
+[32m+[m[32m                <p>At ELECTRIC XTRA, we're not just building technology – we're crafting the future. Our mission is to bridge the gap between human potential and digital innovation, creating solutions that empower individuals and transform industries.</p>[m
+[32m+[m[32m                <p>Founded by visionaries who saw beyond the limitations of current technology, ELECTRIC XTRA represents a quantum leap in digital infrastructure. We combine cutting-edge research with practical applications to deliver solutions that are both revolutionary and reliable.</p>[m
+[32m+[m[32m                <p>Join us as we redefine what's possible in the digital age. The future isn't something that happens to us – it's something we create together.</p>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m            <div class="about-visual">[m
+[32m+[m[32m                <div class="about-graphic"></div>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m        </div>[m
+[32m+[m[41m        [m
+[32m+[m[32m        <!-- Second row with reversed layout -->[m
+[32m+[m[32m        <div class="about-content" style="margin-top: 80px;">[m
+[32m+[m[32m            <div class="about-visual">[m
+[32m+[m[32m                <div class="about-graphic-alt">[m
+[32m+[m[32m                    <div class="hexagon"></div>[m
+[32m+[m[32m                    <div class="hexagon"></div>[m
+[32m+[m[32m                    <div class="hexagon"></div>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m            <div class="about-text">[m
+[32m+[m[32m                <h2>Innovation at Every Level</h2>[m
+[32m+[m[32m                <p>Our commitment to excellence drives us to push boundaries and challenge conventions. With a team of world-class engineers, designers, and visionaries, we're creating solutions that not only meet today's needs but anticipate tomorrow's challenges.</p>[m
+[32m+[m[32m                <p>From quantum computing to neural networks, from blockchain to AI, we're at the forefront of every technological revolution. Our integrated approach ensures that each innovation builds upon the last, creating a synergy that amplifies our impact.</p>[m
+[32m+[m[32m                <p>Experience the power of true digital transformation. With ELECTRIC XTRA, you're not just adopting technology – you're embracing a philosophy of continuous evolution and limitless possibility.</p>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m    </section>[m
+[32m+[m
+[32m+[m[32m    <!-- Contact Section -->[m
+[32m+[m[32m    <section class="contact" id="contact">[m
+[32m+[m[32m        <h2 class="section-title">Get In Touch</h2>[m
+[32m+[m[32m        <div class="contact-container">[m
+[32m+[m[32m            <div class="contact-form">[m
+[32m+[m[32m                <form id="contactForm">[m
+[32m+[m[32m                    <div class="form-group">[m
+[32m+[m[32m                        <label for="name">Name</label>[m
+[32m+[m[32m                        <input type="text" id="name" name="name" required>[m
+[32m+[m[32m                    </div>[m
+[32m+[m[32m                    <div class="form-group">[m
+[32m+[m[32m                        <label for="email">Email</label>[m
+[32m+[m[32m                        <input type="email" id="email" name="email" required>[m
+[32m+[m[32m                    </div>[m
+[32m+[m[32m                    <div class="form-group">[m
+[32m+[m[32m                        <label for="subject">Subject</label>[m
+[32m+[m[32m                        <input type="text" id="subject" name="subject" required>[m
+[32m+[m[32m                    </div>[m
+[32m+[m[32m                    <div class="form-group">[m
+[32m+[m[32m                        <label for="message">Message</label>[m
+[32m+[m[32m                        <textarea id="message" name="message" required></textarea>[m
+[32m+[m[32m                    </div>[m
+[32m+[m[32m                    <button type="submit" class="submit-btn">Send Message</button>[m
+[32m+[m[32m                </form>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m            <div class="contact-info">[m
+[32m+[m[32m                <h3>Connect With Us</h3>[m
+[32m+[m[32m                <div class="info-item">[m
+[32m+[m[32m                    <div class="info-icon">📧</div>[m
+[32m+[m[32m                    <div class="info-details">[m
+[32m+[m[32m                        <h4>Email</h4>[m
+[32m+[m[32m                        <p>contact@electricxtra.tech</p>[m
+[32m+[m[32m                    </div>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="info-item">[m
+[32m+[m[32m                    <div class="info-icon">📱</div>[m
+[32m+[m[32m                    <div class="info-details">[m
+[32m+[m[32m                        <h4>Phone</h4>[m
+[32m+[m[32m                        <p>+1 (555) 123-4567</p>[m
+[32m+[m[32m                    </div>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="info-item">[m
+[32m+[m[32m                    <div class="info-icon">📍</div>[m
+[32m+[m[32m                    <div class="info-details">[m
+[32m+[m[32m                        <h4>Location</h4>[m
+[32m+[m[32m                        <p>Neo Tokyo, Sector 7</p>[m
+[32m+[m[32m                    </div>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m                <div class="map-container">[m
+[32m+[m[32m                    <div class="map-placeholder">[m
+[32m+[m[32m                        <p>Interactive Map</p>[m
+[32m+[m[32m                        <p style="font-size: 0.9rem; margin-top: 10px;">Neo Tokyo, Sector 7</p>[m
+[32m+[m[32m                    </div>[m
+[32m+[m[32m                    <div class="map-overlay"></div>[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m    </section>[m
+[32m+[m
+[32m+[m[32m    <!-- Footer -->[m
+[32m+[m[32m    <footer>[m
+[32m+[m[32m        <div class="footer-content">[m
+[32m+[m[32m            <div class="footer-links">[m
+[32m+[m[32m                <a href="#privacy">Privacy Policy</a>[m
+[32m+[m[32m                <a href="#terms">Terms of Service</a>[m
+[32m+[m[32m                <a href="#careers">Careers</a>[m
+[32m+[m[32m            </div>[m
+[32m+[m[32m            <p class="copyright">© 2025 ELECTRIC XTRA. All rights reserved. Building tomorrow, today. | Design: <a href="https://templatemo.com" target="_blank" rel="nofollow noopener">TemplateMo</a></p>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m    </footer>[m
+[32m+[m[32m<script src="templatemo-electric-scripts.js"></script>[m
+[32m+[m[32m</body>[m
+[32m+[m[32m</html>[m
+\ No newline at end of file[m
+[1mdiff --git a/templatemo-electric-scripts.js b/templatemo-electric-scripts.js[m
+[1mnew file mode 100644[m
+[1mindex 0000000..fcb8267[m
+[1m--- /dev/null[m
+[1m+++ b/templatemo-electric-scripts.js[m
+[36m@@ -0,0 +1,211 @@[m
+[32m+[m[32m// JavaScript Document[m
+[32m+[m
+[32m+[m[32m/*[m
+[32m+[m
+[32m+[m[32mTemplateMo 596 Electric Xtra[m
+[32m+[m
+[32m+[m[32mhttps://templatemo.com/tm-596-electric-xtra[m
+[32m+[m
+[32m+[m[32m*/[m
+[32m+[m
+[32m+[m[32m// Create floating particles[m
+[32m+[m[32m        function createParticles() {[m
+[32m+[m[32m            const particlesContainer = document.getElementById('particles');[m
+[32m+[m[32m            const particleCount = 30;[m
+[32m+[m
+[32m+[m[32m            for (let i = 0; i < particleCount; i++) {[m
+[32m+[m[32m                const particle = document.createElement('div');[m
+[32m+[m[32m                particle.className = 'particle';[m
+[32m+[m[32m                particle.style.left = Math.random() * 100 + '%';[m
+[32m+[m[32m                particle.style.animationDelay = Math.random() * 15 + 's';[m
+[32m+[m[32m                particle.style.animationDuration = (Math.random() * 10 + 15) + 's';[m
+[32m+[m[41m                [m
+[32m+[m[32m                // Randomly assign orange or blue color[m
+[32m+[m[32m                if (Math.random() > 0.5) {[m
+[32m+[m[32m                    particle.style.setProperty('--particle-color', '#00B2FF');[m
+[32m+[m[32m                    const before = particle.style.getPropertyValue('--particle-color');[m
+[32m+[m[32m                    particle.style.background = '#00B2FF';[m
+[32m+[m[32m                }[m
+[32m+[m[41m                [m
+[32m+[m[32m                particlesContainer.appendChild(particle);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        // Mobile menu toggle[m
+[32m+[m[32m        const menuToggle = document.getElementById('menuToggle');[m
+[32m+[m[32m        const navLinks = document.getElementById('navLinks');[m
+[32m+[m
+[32m+[m[32m        menuToggle.addEventListener('click', () => {[m
+[32m+[m[32m            menuToggle.classList.toggle('active');[m
+[32m+[m[32m            navLinks.classList.toggle('active');[m
+[32m+[m[32m        });[m
+[32m+[m
+[32m+[m[32m        // Close mobile menu when clicking a link[m
+[32m+[m[32m        document.querySelectorAll('.nav-links a').forEach(link => {[m
+[32m+[m[32m            link.addEventListener('click', () => {[m
+[32m+[m[32m                menuToggle.classList.remove('active');[m
+[32m+[m[32m                navLinks.classList.remove('active');[m
+[32m+[m[32m            });[m
+[32m+[m[32m        });[m
+[32m+[m
+[32m+[m[32m        // Active navigation highlighting[m
+[32m+[m[32m        const sections = document.querySelectorAll('section');[m
+[32m+[m[32m        const navItems = document.querySelectorAll('.nav-link');[m
+[32m+[m
+[32m+[m[32m        function updateActiveNav() {[m
+[32m+[m[32m            const scrollPosition = window.pageYOffset + 100;[m
+[32m+[m
+[32m+[m[32m            sections.forEach((section, index) => {[m
+[32m+[m[32m                const sectionTop = section.offsetTop;[m
+[32m+[m[32m                const sectionHeight = section.offsetHeight;[m
+[32m+[m
+[32m+[m[32m                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {[m
+[32m+[m[32m                    navItems.forEach(item => item.classList.remove('active'));[m
+[32m+[m[32m                    const currentNav = document.querySelector(`.nav-link[href="#${section.id}"]`);[m
+[32m+[m[32m                    if (currentNav) currentNav.classList.add('active');[m
+[32m+[m[32m                }[m
+[32m+[m[32m            });[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        // Navbar scroll effect[m
+[32m+[m[32m        window.addEventListener('scroll', function() {[m
+[32m+[m[32m            const navbar = document.getElementById('navbar');[m
+[32m+[m[32m            if (window.scrollY > 50) {[m
+[32m+[m[32m                navbar.classList.add('scrolled');[m
+[32m+[m[32m            } else {[m
+[32m+[m[32m                navbar.classList.remove('scrolled');[m
+[32m+[m[32m            }[m
+[32m+[m[32m            updateActiveNav();[m
+[32m+[m[32m        });[m
+[32m+[m
+[32m+[m[32m        // Initial active nav update[m
+[32m+[m[32m        updateActiveNav();[m
+[32m+[m
+[32m+[m[32m        // Smooth scrolling for navigation links[m
+[32m+[m[32m        document.querySelectorAll('a[href^="#"]').forEach(anchor => {[m
+[32m+[m[32m            anchor.addEventListener('click', function (e) {[m
+[32m+[m[32m                e.preventDefault();[m
+[32m+[m[32m                const target = document.querySelector(this.getAttribute('href'));[m
+[32m+[m[32m                if (target) {[m
+[32m+[m[32m                    target.scrollIntoView({[m
+[32m+[m[32m                        behavior: 'smooth',[m
+[32m+[m[32m                        block: 'start'[m
+[32m+[m[32m                    });[m
+[32m+[m[32m                }[m
+[32m+[m[32m            });[m
+[32m+[m[32m        });[m
+[32m+[m
+[32m+[m[32m        // Feature tabs functionality[m
+[32m+[m[32m        const tabs = document.querySelectorAll('.tab-item');[m
+[32m+[m[32m        const panels = document.querySelectorAll('.content-panel');[m
+[32m+[m
+[32m+[m[32m        tabs.forEach(tab => {[m
+[32m+[m[32m            tab.addEventListener('click', () => {[m
+[32m+[m[32m                const tabId = tab.getAttribute('data-tab');[m
+[32m+[m[41m                [m
+[32m+[m[32m                // Remove active class from all tabs and panels[m
+[32m+[m[32m                tabs.forEach(t => t.classList.remove('active'));[m
+[32m+[m[32m                panels.forEach(p => p.classList.remove('active'));[m
+[32m+[m[41m                [m
+[32m+[m[32m                // Add active class to clicked tab and corresponding panel[m
+[32m+[m[32m                tab.classList.add('active');[m
+[32m+[m[32m                document.getElementById(tabId).classList.add('active');[m
+[32m+[m[32m            });[m
+[32m+[m[32m        });[m
+[32m+[m
+[32m+[m[32m        // Form submission[m
+[32m+[m[32m        document.getElementById('contactForm').addEventListener('submit', function(e) {[m
+[32m+[m[32m            e.preventDefault();[m
+[32m+[m[32m            // Add your form submission logic here[m
+[32m+[m[32m            alert('Message sent! We\'ll get back to you soon.');[m
+[32m+[m[32m            this.reset();[m
+[32m+[m[32m        });[m
+[32m+[m
+[32m+[m[32m        // Initialize particles[m
+[32m+[m[32m        createParticles();[m
+[32m+[m
+[32m+[m[32m        // Text rotation with character animation[m
+[32m+[m[32m        const textSets = document.querySelectorAll('.text-set');[m
+[32m+[m[32m        let currentIndex = 0;[m
+[32m+[m[32m        let isAnimating = false;[m
+[32m+[m
+[32m+[m[32m        function wrapTextInSpans(element) {[m
+[32m+[m[32m            const text = element.textContent;[m
+[32m+[m[32m            element.innerHTML = text.split('').map((char, i) =>[m[41m [m
+[32m+[m[32m                `<span class="char" style="animation-delay: ${i * 0.05}s">${char === ' ' ? '&nbsp;' : char}</span>`[m
+[32m+[m[32m            ).join('');[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        function animateTextIn(textSet) {[m
+[32m+[m[32m            const glitchText = textSet.querySelector('.glitch-text');[m
+[32m+[m[32m            const subtitle = textSet.querySelector('.subtitle');[m
+[32m+[m[41m            [m
+[32m+[m[32m            // Wrap text in spans for animation[m
+[32m+[m[32m            wrapTextInSpans(glitchText);[m
+[32m+[m[41m            [m
+[32m+[m[32m            // Update data attribute for glitch effect[m
+[32m+[m[32m            glitchText.setAttribute('data-text', glitchText.textContent);[m
+[32m+[m[41m            [m
+[32m+[m[32m            // Show subtitle after main text[m
+[32m+[m[32m            setTimeout(() => {[m
+[32m+[m[32m                subtitle.classList.add('visible');[m
+[32m+[m[32m            }, 800);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        function animateTextOut(textSet) {[m
+[32m+[m[32m            const chars = textSet.querySelectorAll('.char');[m
+[32m+[m[32m            const subtitle = textSet.querySelector('.subtitle');[m
+[32m+[m[41m            [m
+[32m+[m[32m            // Animate characters out[m
+[32m+[m[32m            chars.forEach((char, i) => {[m
+[32m+[m[32m                char.style.animationDelay = `${i * 0.02}s`;[m
+[32m+[m[32m                char.classList.add('out');[m
+[32m+[m[32m            });[m
+[32m+[m[41m            [m
+[32m+[m[32m            // Hide subtitle[m
+[32m+[m[32m            subtitle.classList.remove('visible');[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        function rotateText() {[m
+[32m+[m[32m            if (isAnimating) return;[m
+[32m+[m[32m            isAnimating = true;[m
+[32m+[m
+[32m+[m[32m            const currentSet = textSets[currentIndex];[m
+[32m+[m[32m            const nextIndex = (currentIndex + 1) % textSets.length;[m
+[32m+[m[32m            const nextSet = textSets[nextIndex];[m
+[32m+[m
+[32m+[m[32m            // Animate out current text[m
+[32m+[m[32m            animateTextOut(currentSet);[m
+[32m+[m
+[32m+[m[32m            // After out animation, switch sets[m
+[32m+[m[32m            setTimeout(() => {[m
+[32m+[m[32m                currentSet.classList.remove('active');[m
+[32m+[m[32m                nextSet.classList.add('active');[m
+[32m+[m[32m                animateTextIn(nextSet);[m
+[32m+[m[41m                [m
+[32m+[m[32m                currentIndex = nextIndex;[m
+[32m+[m[32m                isAnimating = false;[m
+[32m+[m[32m            }, 600);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        // Initialize first text set[m
+[32m+[m[32m        textSets[0].classList.add('active');[m
+[32m+[m[32m        animateTextIn(textSets[0]);[m
+[32m+[m
+[32m+[m[32m        // Start rotation after initial display[m
+[32m+[m[32m        setTimeout(() => {[m
+[32m+[m[32m            setInterval(rotateText, 5000); // Change every 5 seconds[m
+[32m+[m[32m        }, 4000);[m
+[32m+[m
+[32m+[m[32m        // Add random glitch effect[m
+[32m+[m[32m        setInterval(() => {[m
+[32m+[m[32m            const glitchTexts = document.querySelectorAll('.glitch-text');[m
+[32m+[m[32m            glitchTexts.forEach(text => {[m
+[32m+[m[32m                if (Math.random() > 0.95) {[m
+[32m+[m[32m                    text.style.animation = 'none';[m
+[32m+[m[32m                    setTimeout(() => {[m
+[32m+[m[32m                        text.style.animation = '';[m
+[32m+[m[32m                    }, 200);[m
+[32m+[m[32m                }[m
+[32m+[m[32m            });[m
+[32m+[m[32m        }, 3000);[m
+\ No newline at end of file[m
+[1mdiff --git a/templatemo-electric-xtra.css b/templatemo-electric-xtra.css[m
+[1mnew file mode 100644[m
+[1mindex 0000000..6f9c475[m
+[1m--- /dev/null[m
+[1m+++ b/templatemo-electric-xtra.css[m
+[36m@@ -0,0 +1,1132 @@[m
+[32m+[m[32m/*[m
+[32m+[m
+[32m+[m[32mTemplateMo 596 Electric Xtra[m
+[32m+[m
+[32m+[m[32mhttps://templatemo.com/tm-596-electric-xtra[m
+[32m+[m
+[32m+[m[32m*/[m
+[32m+[m
+[32m+[m[32m@charset "utf-8";[m
+[32m+[m
+[32m+[m[32m/* CSS Document */[m
+[32m+[m
+[32m+[m[32m* {[m
+[32m+[m[32m            margin: 0;[m
+[32m+[m[32m            padding: 0;[m
+[32m+[m[32m            box-sizing: border-box;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        body {[m
+[32m+[m[32m            font-family: 'Rajdhani', sans-serif;[m
+[32m+[m[32m            background: #0a0a0a;[m
+[32m+[m[32m            color: #ffffff;[m
+[32m+[m[32m            overflow-x: hidden;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            font-weight: 400;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Animated background with hexagon pattern */[m
+[32m+[m[32m        .grid-bg {[m
+[32m+[m[32m            position: fixed;[m
+[32m+[m[32m            top: 0;[m
+[32m+[m[32m            left: 0;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            height: 100%;[m
+[32m+[m[32m            background-image:[m[41m [m
+[32m+[m[32m                radial-gradient(circle at 25% 25%, transparent 2%, rgba(255, 94, 0, 0.03) 2%, rgba(255, 94, 0, 0.03) 3%, transparent 3%),[m
+[32m+[m[32m                radial-gradient(circle at 75% 75%, transparent 2%, rgba(0, 178, 255, 0.03) 2%, rgba(0, 178, 255, 0.03) 3%, transparent 3%);[m
+[32m+[m[32m            background-size: 80px 80px;[m
+[32m+[m[32m            animation: grid-move 30s linear infinite;[m
+[32m+[m[32m            z-index: -2;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Animated shapes */[m
+[32m+[m[32m        .shapes-container {[m
+[32m+[m[32m            position: fixed;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            height: 100%;[m
+[32m+[m[32m            pointer-events: none;[m
+[32m+[m[32m            z-index: -1;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .shape {[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            opacity: 0.1;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .shape-circle {[m
+[32m+[m[32m            width: 300px;[m
+[32m+[m[32m            height: 300px;[m
+[32m+[m[32m            border: 2px solid #FF5E00;[m
+[32m+[m[32m            border-radius: 50%;[m
+[32m+[m[32m            top: 10%;[m
+[32m+[m[32m            left: 10%;[m
+[32m+[m[32m            animation: float-rotate 20s ease-in-out infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .shape-triangle {[m
+[32m+[m[32m            width: 0;[m
+[32m+[m[32m            height: 0;[m
+[32m+[m[32m            border-left: 100px solid transparent;[m
+[32m+[m[32m            border-right: 100px solid transparent;[m
+[32m+[m[32m            border-bottom: 173px solid rgba(0, 178, 255, 0.2);[m
+[32m+[m[32m            top: 60%;[m
+[32m+[m[32m            right: 15%;[m
+[32m+[m[32m            animation: float-rotate 25s ease-in-out infinite reverse;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .shape-square {[m
+[32m+[m[32m            width: 150px;[m
+[32m+[m[32m            height: 150px;[m
+[32m+[m[32m            border: 2px solid #00B2FF;[m
+[32m+[m[32m            transform: rotate(45deg);[m
+[32m+[m[32m            bottom: 20%;[m
+[32m+[m[32m            left: 20%;[m
+[32m+[m[32m            animation: float-rotate 22s ease-in-out infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes float-rotate {[m
+[32m+[m[32m            0%, 100% {[m
+[32m+[m[32m                transform: translateY(0) rotate(0deg) scale(1);[m
+[32m+[m[32m            }[m
+[32m+[m[32m            25% {[m
+[32m+[m[32m                transform: translateY(-30px) rotate(90deg) scale(1.1);[m
+[32m+[m[32m            }[m
+[32m+[m[32m            50% {[m
+[32m+[m[32m                transform: translateY(20px) rotate(180deg) scale(0.9);[m
+[32m+[m[32m            }[m
+[32m+[m[32m            75% {[m
+[32m+[m[32m                transform: translateY(-10px) rotate(270deg) scale(1.05);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Gradient overlay */[m
+[32m+[m[32m        .gradient-overlay {[m
+[32m+[m[32m            position: fixed;[m
+[32m+[m[32m            top: 0;[m
+[32m+[m[32m            left: 0;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            height: 100%;[m
+[32m+[m[32m            background: radial-gradient(circle at 20% 50%, rgba(255, 94, 0, 0.15) 0%, transparent 50%),[m
+[32m+[m[32m                        radial-gradient(circle at 80% 50%, rgba(0, 178, 255, 0.15) 0%, transparent 50%),[m
+[32m+[m[32m                        radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.8) 0%, transparent 100%);[m
+[32m+[m[32m            z-index: -1;[m
+[32m+[m[32m            animation: gradient-shift 10s ease-in-out infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes gradient-shift {[m
+[32m+[m[32m            0%, 100% { transform: scale(1) rotate(0deg); }[m
+[32m+[m[32m            50% { transform: scale(1.1) rotate(180deg); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes grid-move {[m
+[32m+[m[32m            0% { transform: translate(0, 0); }[m
+[32m+[m[32m            100% { transform: translate(80px, 80px); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Floating particles */[m
+[32m+[m[32m        .particle {[m
+[32m+[m[32m            position: fixed;[m
+[32m+[m[32m            pointer-events: none;[m
+[32m+[m[32m            opacity: 0;[m
+[32m+[m[32m            z-index: 1;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .particle::before {[m
+[32m+[m[32m            content: '';[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            width: 2px;[m
+[32m+[m[32m            height: 2px;[m
+[32m+[m[32m            background: #FF5E00;[m
+[32m+[m[32m            box-shadow: 0 0 10px #FF5E00, 0 0 20px #FF5E00;[m
+[32m+[m[32m            animation: float-up 15s linear infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes float-up {[m
+[32m+[m[32m            0% {[m
+[32m+[m[32m                transform: translateY(100vh) rotate(0deg);[m
+[32m+[m[32m                opacity: 0;[m
+[32m+[m[32m            }[m
+[32m+[m[32m            10% {[m
+[32m+[m[32m                opacity: 1;[m
+[32m+[m[32m            }[m
+[32m+[m[32m            90% {[m
+[32m+[m[32m                opacity: 1;[m
+[32m+[m[32m            }[m
+[32m+[m[32m            100% {[m
+[32m+[m[32m                transform: translateY(-100vh) rotate(720deg);[m
+[32m+[m[32m                opacity: 0;[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Navigation */[m
+[32m+[m[32m        nav {[m
+[32m+[m[32m            position: fixed;[m
+[32m+[m[32m            top: 0;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            padding: 20px 50px;[m
+[32m+[m[32m            background: rgba(10, 10, 10, 0.8);[m
+[32m+[m[32m            backdrop-filter: blur(10px);[m
+[32m+[m[32m            z-index: 1000;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m            border-bottom: 1px solid rgba(255, 94, 0, 0.1);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        nav.scrolled {[m
+[32m+[m[32m            padding: 15px 50px;[m
+[32m+[m[32m            background: rgba(10, 10, 10, 0.95);[m
+[32m+[m[32m            box-shadow: 0 5px 30px rgba(255, 94, 0, 0.2);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .nav-container {[m
+[32m+[m[32m            max-width: 1200px;[m
+[32m+[m[32m            margin: 0 auto;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            justify-content: space-between;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .logo-link {[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            text-decoration: none;[m
+[32m+[m[32m            gap: 10px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .logo-svg {[m
+[32m+[m[32m            width: 40px;[m
+[32m+[m[32m            height: 40px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .logo-text {[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-size: 24px;[m
+[32m+[m[32m            font-weight: 900;[m
+[32m+[m[32m            background: linear-gradient(45deg, #FF5E00, #00B2FF);[m
+[32m+[m[32m            -webkit-background-clip: text;[m
+[32m+[m[32m            -webkit-text-fill-color: transparent;[m
+[32m+[m[32m            animation: glow 2s ease-in-out infinite;[m
+[32m+[m[32m            text-shadow: 0 0 30px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes glow {[m
+[32m+[m[32m            0%, 100% {[m[41m [m
+[32m+[m[32m                filter: brightness(1);[m
+[32m+[m[32m                text-shadow: 0 0 30px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m            }[m
+[32m+[m[32m            50% {[m[41m [m
+[32m+[m[32m                filter: brightness(1.5);[m
+[32m+[m[32m                text-shadow: 0 0 40px rgba(255, 94, 0, 0.8);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .nav-links {[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            gap: 30px;[m
+[32m+[m[32m            list-style: none;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .nav-links a {[m
+[32m+[m[32m            text-decoration: none;[m
+[32m+[m[32m            color: #ffffff;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m            padding: 8px 16px;[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-weight: 500;[m
+[32m+[m[32m            font-size: 14px;[m
+[32m+[m[32m            text-transform: uppercase;[m
+[32m+[m[32m            letter-spacing: 1px;[m
+[32m+[m[32m            opacity: 0.7;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .nav-links a.active {[m
+[32m+[m[32m            opacity: 1;[m
+[32m+[m[32m            color: #FF5E00;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .nav-links a::before {[m
+[32m+[m[32m            content: '';[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            top: 0;[m
+[32m+[m[32m            left: 0;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            height: 100%;[m
+[32m+[m[32m            border: 1px solid transparent;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .nav-links a:hover::before,[m
+[32m+[m[32m        .nav-links a.active::before {[m
+[32m+[m[32m            border-color: #FF5E00;[m
+[32m+[m[32m            box-shadow: inset 0 0 10px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .nav-links a::after {[m
+[32m+[m[32m            content: '';[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            bottom: 0;[m
+[32m+[m[32m            left: 0;[m
+[32m+[m[32m            width: 0;[m
+[32m+[m[32m            height: 2px;[m
+[32m+[m[32m            background: linear-gradient(90deg, #FF5E00, #00B2FF);[m
+[32m+[m[32m            transition: width 0.3s ease;[m
+[32m+[m[32m            box-shadow: 0 0 10px rgba(255, 94, 0, 0.8);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .nav-links a:hover::after,[m
+[32m+[m[32m        .nav-links a.active::after {[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Mobile menu */[m
+[32m+[m[32m        .menu-toggle {[m
+[32m+[m[32m            display: none;[m
+[32m+[m[32m            flex-direction: column;[m
+[32m+[m[32m            cursor: pointer;[m
+[32m+[m[32m            gap: 4px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .menu-toggle span {[m
+[32m+[m[32m            width: 25px;[m
+[32m+[m[32m            height: 2px;[m
+[32m+[m[32m            background: #FF5E00;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .menu-toggle.active span:nth-child(1) {[m
+[32m+[m[32m            transform: rotate(45deg) translate(5px, 5px);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .menu-toggle.active span:nth-child(2) {[m
+[32m+[m[32m            opacity: 0;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .menu-toggle.active span:nth-child(3) {[m
+[32m+[m[32m            transform: rotate(-45deg) translate(5px, -5px);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Hero Section */[m
+[32m+[m[32m        .hero {[m
+[32m+[m[32m            min-height: 100vh;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            flex-direction: column;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            padding: 80px 20px 20px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .hero-content {[m
+[32m+[m[32m            text-align: center;[m
+[32m+[m[32m            max-width: 1200px;[m
+[32m+[m[32m            animation: fade-in-up 1s ease-out;[m
+[32m+[m[32m            z-index: 10;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            flex: 1;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            flex-direction: column;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Text Rotator Styles */[m
+[32m+[m[32m        .text-rotator {[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            min-height: 100px;[m
+[32m+[m[32m            margin-bottom: 20px;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .text-set {[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            opacity: 0;[m
+[32m+[m[32m            display: none;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .text-set.active {[m
+[32m+[m[32m            opacity: 1;[m
+[32m+[m[32m            display: block;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .glitch-text {[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-size: clamp(0.98rem, 2.94vw, 2.4rem);[m
+[32m+[m[32m            font-weight: 900;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            text-transform: uppercase;[m
+[32m+[m[32m            letter-spacing: 0.1em;[m
+[32m+[m[32m            text-shadow: 0 0 20px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m            overflow: hidden;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .char {[m
+[32m+[m[32m            display: inline-block;[m
+[32m+[m[32m            opacity: 0;[m
+[32m+[m[32m            transform: translateY(50px);[m
+[32m+[m[32m            animation: charFlyIn 0.5s ease-out forwards;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes charFlyIn {[m
+[32m+[m[32m            to {[m
+[32m+[m[32m                opacity: 1;[m
+[32m+[m[32m                transform: translateY(0);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .char.out {[m
+[32m+[m[32m            animation: charFlyOut 0.3s ease-in forwards;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes charFlyOut {[m
+[32m+[m[32m            to {[m
+[32m+[m[32m                opacity: 0;[m
+[32m+[m[32m                transform: translateY(-30px) rotateX(90deg);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .subtitle {[m
+[32m+[m[32m            font-size: 1.5rem;[m
+[32m+[m[32m            margin: 20px 0;[m
+[32m+[m[32m            opacity: 0;[m
+[32m+[m[32m            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);[m
+[32m+[m[32m            font-weight: 300;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .subtitle.visible {[m
+[32m+[m[32m            animation: subtitleFade 0.8s ease-out 0.5s forwards;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes subtitleFade {[m
+[32m+[m[32m            to {[m
+[32m+[m[32m                opacity: 0.6;[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes fade-in-up {[m
+[32m+[m[32m            from {[m
+[32m+[m[32m                opacity: 0;[m
+[32m+[m[32m                transform: translateY(30px);[m
+[32m+[m[32m            }[m
+[32m+[m[32m            to {[m
+[32m+[m[32m                opacity: 1;[m
+[32m+[m[32m                transform: translateY(0);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .glitch-text {[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-size: clamp(2.6rem, 10vw, 3.8rem);[m
+[32m+[m[32m            font-weight: 900;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            text-transform: uppercase;[m
+[32m+[m[32m            letter-spacing: 0.1em;[m
+[32m+[m[32m            text-shadow: 0 0 20px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .glitch-text::before,[m
+[32m+[m[32m        .glitch-text::after {[m
+[32m+[m[32m            content: attr(data-text);[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            top: 0;[m
+[32m+[m[32m            left: 0;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            height: 100%;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .glitch-text::before {[m
+[32m+[m[32m            animation: glitch-1 0.5s infinite;[m
+[32m+[m[32m            color: #FF5E00;[m
+[32m+[m[32m            z-index: -1;[m
+[32m+[m[32m            text-shadow: -2px 0 #FF5E00;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .glitch-text::after {[m
+[32m+[m[32m            animation: glitch-2 0.5s infinite;[m
+[32m+[m[32m            color: #00B2FF;[m
+[32m+[m[32m            z-index: -1;[m
+[32m+[m[32m            text-shadow: 2px 0 #00B2FF;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes glitch-1 {[m
+[32m+[m[32m            0%, 100% { clip-path: inset(0 0 0 0); transform: translate(0); }[m
+[32m+[m[32m            20% { clip-path: inset(33% 0 33% 0); transform: translate(-2px); }[m
+[32m+[m[32m            40% { clip-path: inset(66% 0 0 0); transform: translate(2px); }[m
+[32m+[m[32m            60% { clip-path: inset(0 0 66% 0); transform: translate(1px); }[m
+[32m+[m[32m            80% { clip-path: inset(25% 0 50% 0); transform: translate(-1px); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes glitch-2 {[m
+[32m+[m[32m            0%, 100% { clip-path: inset(0 0 0 0); transform: translate(0); }[m
+[32m+[m[32m            20% { clip-path: inset(50% 0 25% 0); transform: translate(2px); }[m
+[32m+[m[32m            40% { clip-path: inset(0 0 75% 0); transform: translate(-2px); }[m
+[32m+[m[32m            60% { clip-path: inset(75% 0 0 0); transform: translate(-1px); }[m
+[32m+[m[32m            80% { clip-path: inset(40% 0 40% 0); transform: translate(1px); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .subtitle {[m
+[32m+[m[32m            font-size: 1.5rem;[m
+[32m+[m[32m            margin: 20px 0;[m
+[32m+[m[32m            opacity: 0.6;[m
+[32m+[m[32m            animation: fade-in 1s ease-out 0.5s both;[m
+[32m+[m[32m            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);[m
+[32m+[m[32m            font-weight: 300;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes fade-in {[m
+[32m+[m[32m            from { opacity: 0; }[m
+[32m+[m[32m            to { opacity: 0.6; }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .cta-container {[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            bottom: 90px;[m
+[32m+[m[32m            left: 50%;[m
+[32m+[m[32m            transform: translateX(-50%);[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            gap: 20px;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m            flex-wrap: wrap;[m
+[32m+[m[32m            z-index: 100;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .cta-button {[m
+[32m+[m[32m            padding: 12px 30px;[m
+[32m+[m[32m            border: none;[m
+[32m+[m[32m            font-size: 1rem;[m
+[32m+[m[32m            cursor: pointer;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            overflow: hidden;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m            text-decoration: none;[m
+[32m+[m[32m            display: inline-block;[m
+[32m+[m[32m            text-transform: uppercase;[m
+[32m+[m[32m            letter-spacing: 0.1em;[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-weight: 700;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .cta-primary {[m
+[32m+[m[32m            background: linear-gradient(45deg, #FF5E00, #00B2FF);[m
+[32m+[m[32m            color: white;[m
+[32m+[m[32m            animation: pulse 2s infinite;[m
+[32m+[m[32m            box-shadow: 0 0 30px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes pulse {[m
+[32m+[m[32m            0%, 100% {[m[41m [m
+[32m+[m[32m                transform: scale(1);[m
+[32m+[m[32m                box-shadow: 0 0 30px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m            }[m
+[32m+[m[32m            50% {[m[41m [m
+[32m+[m[32m                transform: scale(1.05);[m
+[32m+[m[32m                box-shadow: 0 0 40px rgba(255, 94, 0, 0.8);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .cta-secondary {[m
+[32m+[m[32m            background: transparent;[m
+[32m+[m[32m            color: #FF5E00;[m
+[32m+[m[32m            border: 2px solid #FF5E00;[m
+[32m+[m[32m            box-shadow: inset 0 0 20px rgba(255, 94, 0, 0.1);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .cta-button::before {[m
+[32m+[m[32m            content: '';[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            top: 50%;[m
+[32m+[m[32m            left: 50%;[m
+[32m+[m[32m            width: 0;[m
+[32m+[m[32m            height: 0;[m
+[32m+[m[32m            background: rgba(255, 255, 255, 0.2);[m
+[32m+[m[32m            border-radius: 50%;[m
+[32m+[m[32m            transform: translate(-50%, -50%);[m
+[32m+[m[32m            transition: width 0.6s, height 0.6s;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .cta-button:hover::before {[m
+[32m+[m[32m            width: 300px;[m
+[32m+[m[32m            height: 300px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .cta-secondary:hover {[m
+[32m+[m[32m            background: rgba(255, 94, 0, 0.1);[m
+[32m+[m[32m            color: white;[m
+[32m+[m[32m            transform: translateY(-2px);[m
+[32m+[m[32m            box-shadow: 0 10px 40px rgba(255, 94, 0, 0.4), inset 0 0 30px rgba(255, 94, 0, 0.2);[m
+[32m+[m[32m            border-color: #ffffff;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Features Section with Tabs */[m
+[32m+[m[32m        .features {[m
+[32m+[m[32m            padding: 100px 20px;[m
+[32m+[m[32m            max-width: 1200px;[m
+[32m+[m[32m            margin: 0 auto;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .section-title {[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-size: 3rem;[m
+[32m+[m[32m            font-weight: 900;[m
+[32m+[m[32m            text-align: center;[m
+[32m+[m[32m            margin-bottom: 60px;[m
+[32m+[m[32m            background: linear-gradient(45deg, #FF5E00, #00B2FF);[m
+[32m+[m[32m            -webkit-background-clip: text;[m
+[32m+[m[32m            -webkit-text-fill-color: transparent;[m
+[32m+[m[32m            text-transform: uppercase;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .features-container {[m
+[32m+[m[32m            display: grid;[m
+[32m+[m[32m            grid-template-columns: 300px 1fr;[m
+[32m+[m[32m            gap: 40px;[m
+[32m+[m[32m            align-items: start;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .feature-tabs {[m
+[32m+[m[32m            background: rgba(255, 255, 255, 0.03);[m
+[32m+[m[32m            border: 1px solid rgba(255, 94, 0, 0.2);[m
+[32m+[m[32m            border-radius: 10px;[m
+[32m+[m[32m            padding: 20px;[m
+[32m+[m[32m            backdrop-filter: blur(10px);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .tab-item {[m
+[32m+[m[32m            padding: 15px 20px;[m
+[32m+[m[32m            margin-bottom: 10px;[m
+[32m+[m[32m            cursor: pointer;[m
+[32m+[m[32m            border: 1px solid transparent;[m
+[32m+[m[32m            border-radius: 5px;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m            font-weight: 500;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            gap: 15px;[m
+[32m+[m[32m            font-size: 1.1rem;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .tab-item:hover {[m
+[32m+[m[32m            background: rgba(255, 94, 0, 0.1);[m
+[32m+[m[32m            border-color: rgba(255, 94, 0, 0.3);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .tab-item.active {[m
+[32m+[m[32m            background: linear-gradient(45deg, rgba(255, 94, 0, 0.2), rgba(0, 178, 255, 0.2));[m
+[32m+[m[32m            border-color: #FF5E00;[m
+[32m+[m[32m            box-shadow: 0 0 20px rgba(255, 94, 0, 0.3);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .tab-icon {[m
+[32m+[m[32m            font-size: 1.5rem;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .feature-content {[m
+[32m+[m[32m            background: rgba(255, 255, 255, 0.03);[m
+[32m+[m[32m            border: 1px solid rgba(255, 94, 0, 0.2);[m
+[32m+[m[32m            border-radius: 10px;[m
+[32m+[m[32m            padding: 40px;[m
+[32m+[m[32m            backdrop-filter: blur(10px);[m
+[32m+[m[32m            min-height: 400px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .content-panel {[m
+[32m+[m[32m            display: none;[m
+[32m+[m[32m            animation: fadeIn 0.5s ease;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .content-panel.active {[m
+[32m+[m[32m            display: block;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .content-panel h3 {[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-size: 2rem;[m
+[32m+[m[32m            margin-bottom: 20px;[m
+[32m+[m[32m            background: linear-gradient(45deg, #ffffff, #FF5E00);[m
+[32m+[m[32m            -webkit-background-clip: text;[m
+[32m+[m[32m            -webkit-text-fill-color: transparent;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .content-panel p {[m
+[32m+[m[32m            line-height: 1.8;[m
+[32m+[m[32m            opacity: 0.8;[m
+[32m+[m[32m            margin-bottom: 20px;[m
+[32m+[m[32m            font-size: 1.1rem;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .feature-list {[m
+[32m+[m[32m            list-style: none;[m
+[32m+[m[32m            margin-top: 20px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .feature-list li {[m
+[32m+[m[32m            padding: 10px 0;[m
+[32m+[m[32m            padding-left: 30px;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            opacity: 0.8;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .feature-list li::before {[m
+[32m+[m[32m            content: '▸';[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            left: 0;[m
+[32m+[m[32m            color: #FF5E00;[m
+[32m+[m[32m            font-size: 1.2rem;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* About Section */[m
+[32m+[m[32m        .about {[m
+[32m+[m[32m            padding: 100px 20px;[m
+[32m+[m[32m            max-width: 1200px;[m
+[32m+[m[32m            margin: 0 auto;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .about-content {[m
+[32m+[m[32m            display: grid;[m
+[32m+[m[32m            grid-template-columns: 1fr 1fr;[m
+[32m+[m[32m            gap: 60px;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .about-text h2 {[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-size: 2.5rem;[m
+[32m+[m[32m            margin-bottom: 30px;[m
+[32m+[m[32m            background: linear-gradient(45deg, #FF5E00, #00B2FF);[m
+[32m+[m[32m            -webkit-background-clip: text;[m
+[32m+[m[32m            -webkit-text-fill-color: transparent;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .about-text p {[m
+[32m+[m[32m            line-height: 1.8;[m
+[32m+[m[32m            opacity: 0.8;[m
+[32m+[m[32m            margin-bottom: 20px;[m
+[32m+[m[32m            font-size: 1.1rem;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .about-visual {[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            height: 400px;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .about-graphic {[m
+[32m+[m[32m            width: 300px;[m
+[32m+[m[32m            height: 300px;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            animation: float 6s ease-in-out infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .about-graphic::before,[m
+[32m+[m[32m        .about-graphic::after {[m
+[32m+[m[32m            content: '';[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            border: 2px solid #FF5E00;[m
+[32m+[m[32m            border-radius: 10px;[m
+[32m+[m[32m            box-shadow: 0 0 30px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .about-graphic::before {[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            height: 100%;[m
+[32m+[m[32m            animation: rotate 20s linear infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .about-graphic::after {[m
+[32m+[m[32m            width: 80%;[m
+[32m+[m[32m            height: 80%;[m
+[32m+[m[32m            top: 10%;[m
+[32m+[m[32m            left: 10%;[m
+[32m+[m[32m            border-color: #00B2FF;[m
+[32m+[m[32m            animation: rotate 15s linear infinite reverse;[m
+[32m+[m[32m            box-shadow: 0 0 30px rgba(0, 178, 255, 0.5);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Alternative graphic for second row */[m
+[32m+[m[32m        .about-graphic-alt {[m
+[32m+[m[32m            width: 300px;[m
+[32m+[m[32m            height: 300px;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m            animation: float 6s ease-in-out infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .hexagon {[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            width: 100px;[m
+[32m+[m[32m            height: 100px;[m
+[32m+[m[32m            background: linear-gradient(45deg, #FF5E00, #00B2FF);[m
+[32m+[m[32m            opacity: 0.3;[m
+[32m+[m[32m            clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .hexagon:nth-child(1) {[m
+[32m+[m[32m            width: 150px;[m
+[32m+[m[32m            height: 150px;[m
+[32m+[m[32m            animation: hexagon-rotate 8s linear infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .hexagon:nth-child(2) {[m
+[32m+[m[32m            width: 100px;[m
+[32m+[m[32m            height: 100px;[m
+[32m+[m[32m            animation: hexagon-rotate 12s linear infinite reverse;[m
+[32m+[m[32m            opacity: 0.5;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .hexagon:nth-child(3) {[m
+[32m+[m[32m            width: 200px;[m
+[32m+[m[32m            height: 200px;[m
+[32m+[m[32m            animation: hexagon-rotate 15s linear infinite;[m
+[32m+[m[32m            opacity: 0.2;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes hexagon-rotate {[m
+[32m+[m[32m            0% { transform: rotate(0deg) scale(1); }[m
+[32m+[m[32m            50% { transform: rotate(180deg) scale(1.1); }[m
+[32m+[m[32m            100% { transform: rotate(360deg) scale(1); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Contact Section */[m
+[32m+[m[32m        .contact {[m
+[32m+[m[32m            padding: 100px 20px;[m
+[32m+[m[32m            max-width: 1200px;[m
+[32m+[m[32m            margin: 0 auto;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .contact-container {[m
+[32m+[m[32m            display: grid;[m
+[32m+[m[32m            grid-template-columns: 1fr 1fr;[m
+[32m+[m[32m            gap: 60px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .contact-form {[m
+[32m+[m[32m            background: rgba(255, 255, 255, 0.03);[m
+[32m+[m[32m            border: 1px solid rgba(255, 94, 0, 0.2);[m
+[32m+[m[32m            border-radius: 10px;[m
+[32m+[m[32m            padding: 40px;[m
+[32m+[m[32m            backdrop-filter: blur(10px);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .form-group {[m
+[32m+[m[32m            margin-bottom: 25px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .form-group label {[m
+[32m+[m[32m            display: block;[m
+[32m+[m[32m            margin-bottom: 10px;[m
+[32m+[m[32m            color: #FF5E00;[m
+[32m+[m[32m            font-weight: 500;[m
+[32m+[m[32m            text-transform: uppercase;[m
+[32m+[m[32m            font-size: 0.9rem;[m
+[32m+[m[32m            letter-spacing: 1px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .form-group input,[m
+[32m+[m[32m        .form-group textarea {[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            padding: 15px;[m
+[32m+[m[32m            background: rgba(255, 255, 255, 0.05);[m
+[32m+[m[32m            border: 1px solid rgba(255, 94, 0, 0.3);[m
+[32m+[m[32m            color: white;[m
+[32m+[m[32m            font-size: 1rem;[m
+[32m+[m[32m            border-radius: 5px;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m            font-family: 'Rajdhani', sans-serif;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .form-group input:focus,[m
+[32m+[m[32m        .form-group textarea:focus {[m
+[32m+[m[32m            outline: none;[m
+[32m+[m[32m            border-color: #FF5E00;[m
+[32m+[m[32m            box-shadow: 0 0 20px rgba(255, 94, 0, 0.3);[m
+[32m+[m[32m            background: rgba(255, 255, 255, 0.08);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .form-group textarea {[m
+[32m+[m[32m            min-height: 120px;[m
+[32m+[m[32m            resize: vertical;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .submit-btn {[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            padding: 15px;[m
+[32m+[m[32m            background: linear-gradient(45deg, #FF5E00, #00B2FF);[m
+[32m+[m[32m            color: white;[m
+[32m+[m[32m            border: none;[m
+[32m+[m[32m            border-radius: 5px;[m
+[32m+[m[32m            font-size: 1.1rem;[m
+[32m+[m[32m            font-weight: 700;[m
+[32m+[m[32m            text-transform: uppercase;[m
+[32m+[m[32m            letter-spacing: 1px;[m
+[32m+[m[32m            cursor: pointer;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .submit-btn:hover {[m
+[32m+[m[32m            transform: translateY(-2px);[m
+[32m+[m[32m            box-shadow: 0 10px 30px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .contact-info {[m
+[32m+[m[32m            padding: 40px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .contact-info h3 {[m
+[32m+[m[32m            font-family: 'Orbitron', monospace;[m
+[32m+[m[32m            font-size: 2rem;[m
+[32m+[m[32m            margin-bottom: 30px;[m
+[32m+[m[32m            background: linear-gradient(45deg, #ffffff, #FF5E00);[m
+[32m+[m[32m            -webkit-background-clip: text;[m
+[32m+[m[32m            -webkit-text-fill-color: transparent;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .info-item {[m
+[32m+[m[32m            margin-bottom: 30px;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            gap: 20px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .info-icon {[m
+[32m+[m[32m            width: 50px;[m
+[32m+[m[32m            height: 50px;[m
+[32m+[m[32m            background: linear-gradient(45deg, #FF5E00, #00B2FF);[m
+[32m+[m[32m            border-radius: 50%;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m            font-size: 1.5rem;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .info-details h4 {[m
+[32m+[m[32m            color: #FF5E00;[m
+[32m+[m[32m            margin-bottom: 5px;[m
+[32m+[m[32m            font-size: 1.1rem;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .info-details p {[m
+[32m+[m[32m            opacity: 0.8;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Map Section */[m
+[32m+[m[32m        .map-container {[m
+[32m+[m[32m            margin-top: 40px;[m
+[32m+[m[32m            background: rgba(255, 255, 255, 0.03);[m
+[32m+[m[32m            border: 1px solid rgba(255, 94, 0, 0.2);[m
+[32m+[m[32m            border-radius: 10px;[m
+[32m+[m[32m            padding: 20px;[m
+[32m+[m[32m            backdrop-filter: blur(10px);[m
+[32m+[m[32m            height: 300px;[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            align-items: center;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m            position: relative;[m
+[32m+[m[32m            overflow: hidden;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .map-placeholder {[m
+[32m+[m[32m            text-align: center;[m
+[32m+[m[32m            opacity: 0.6;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .map-overlay {[m
+[32m+[m[32m            position: absolute;[m
+[32m+[m[32m            top: 0;[m
+[32m+[m[32m            left: 0;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            height: 100%;[m
+[32m+[m[32m            background: linear-gradient(45deg, transparent 40%, rgba(255, 94, 0, 0.1) 50%, transparent 60%);[m
+[32m+[m[32m            animation: scan 3s linear infinite;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes scan {[m
+[32m+[m[32m            0% { transform: translateX(-100%); }[m
+[32m+[m[32m            100% { transform: translateX(100%); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Footer */[m
+[32m+[m[32m        footer {[m
+[32m+[m[32m            background: rgba(0, 0, 0, 0.8);[m
+[32m+[m[32m            border-top: 1px solid rgba(255, 94, 0, 0.2);[m
+[32m+[m[32m            padding: 40px 20px;[m
+[32m+[m[32m            text-align: center;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .footer-content {[m
+[32m+[m[32m            max-width: 1200px;[m
+[32m+[m[32m            margin: 0 auto;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .footer-links {[m
+[32m+[m[32m            display: flex;[m
+[32m+[m[32m            justify-content: center;[m
+[32m+[m[32m            gap: 30px;[m
+[32m+[m[32m            margin-bottom: 20px;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .footer-links a {[m
+[32m+[m[32m            color: #FF5E00;[m
+[32m+[m[32m            text-decoration: none;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m            font-weight: 500;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .footer-links a:hover {[m
+[32m+[m[32m            color: #00B2FF;[m
+[32m+[m[32m            text-shadow: 0 0 10px currentColor;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .copyright {[m
+[32m+[m[32m            opacity: 0.6;[m
+[32m+[m[32m            font-size: 0.9rem;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .copyright a {[m
+[32m+[m[32m            color: #FF5E00;[m
+[32m+[m[32m            text-decoration: none;[m
+[32m+[m[32m            transition: all 0.3s ease;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        .copyright a:hover {[m
+[32m+[m[32m            color: #00B2FF;[m
+[32m+[m[32m            text-shadow: 0 0 10px currentColor;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Scanlines effect */[m
+[32m+[m[32m        .scanlines {[m
+[32m+[m[32m            position: fixed;[m
+[32m+[m[32m            top: 0;[m
+[32m+[m[32m            left: 0;[m
+[32m+[m[32m            width: 100%;[m
+[32m+[m[32m            height: 100%;[m
+[32m+[m[32m            pointer-events: none;[m
+[32m+[m[32m            background: linear-gradient([m
+[32m+[m[32m                transparent 50%,[m
+[32m+[m[32m                rgba(255, 94, 0, 0.01) 50%[m
+[32m+[m[32m            );[m
+[32m+[m[32m            background-size: 100% 4px;[m
+[32m+[m[32m            animation: scanlines 8s linear infinite;[m
+[32m+[m[32m            z-index: 2;[m
+[32m+[m[32m            pointer-events: none;[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes scanlines {[m
+[32m+[m[32m            0% { transform: translateY(0); }[m
+[32m+[m[32m            100% { transform: translateY(10px); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes fadeIn {[m
+[32m+[m[32m            from { opacity: 0; transform: translateY(20px); }[m
+[32m+[m[32m            to { opacity: 1; transform: translateY(0); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes float {[m
+[32m+[m[32m            0%, 100% {[m[41m [m
+[32m+[m[32m                transform: translateY(0);[m
+[32m+[m[32m                box-shadow: 0 0 30px rgba(255, 94, 0, 0.5);[m
+[32m+[m[32m            }[m
+[32m+[m[32m            50% {[m[41m [m
+[32m+[m[32m                transform: translateY(-10px);[m
+[32m+[m[32m                box-shadow: 0 10px 40px rgba(255, 94, 0, 0.7);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        @keyframes rotate {[m
+[32m+[m[32m            0% { transform: rotate(0deg); }[m
+[32m+[m[32m            100% { transform: rotate(360deg); }[m
+[32m+[m[32m        }[m
+[32m+[m
+[32m+[m[32m        /* Responsive */[m
+[32m+[m[32m        @media (max-width: 768px) {[m
+[32m+[m[32m            nav {[m
+[32m+[m[32m                padding: 15px 20px;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .nav-links {[m
+[32m+[m[32m                position: fixed;[m
+[32m+[m[32m                top: 70px;[m
+[32m+[m[32m                left: -100%;[m
+[32m+[m[32m                width: 100%;[m
+[32m+[m[32m                height: calc(100vh - 70px);[m
+[32m+[m[32m                background: rgba(10, 10, 10, 0.95);[m
+[32m+[m[32m                flex-direction: column;[m
+[32m+[m[32m                align-items: center;[m
+[32m+[m[32m                justify-content: start;[m
+[32m+[m[32m                padding-top: 50px;[m
+[32m+[m[32m                transition: left 0.3s ease;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .nav-links.active {[m
+[32m+[m[32m                left: 0;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .menu-toggle {[m
+[32m+[m[32m                display: flex;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .hero-content {[m
+[32m+[m[32m                padding: 0 20px;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .glitch-text {[m
+[32m+[m[32m                font-size: clamp(1.2rem, 4.9vw, 2.4rem);[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .text-rotator {[m
+[32m+[m[32m                min-height: 150px;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .subtitle {[m
+[32m+[m[32m                font-size: 1.2rem;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .cta-container {[m
+[32m+[m[32m                flex-direction: column;[m
+[32m+[m[32m                align-items: center;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .cta-button {[m
+[32m+[m[32m                width: 100%;[m
+[32m+[m[32m                max-width: 300px;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .features-container {[m
+[32m+[m[32m                grid-template-columns: 1fr;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .feature-tabs {[m
+[32m+[m[32m                display: block;[m
+[32m+[m[32m                padding: 20px;[m
+[32m+[m[32m                max-width: 100%;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .tab-item {[m
+[32m+[m[32m                width: 100%;[m
+[32m+[m[32m                margin-bottom: 10px;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .about-content,[m
+[32m+[m[32m            .contact-container {[m
+[32m+[m[32m                grid-template-columns: 1fr;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .about-graphic {[m
+[32m+[m[32m                width: 200px;[m
+[32m+[m[32m                height: 200px;[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            .shape-circle,[m
+[32m+[m[32m            .shape-triangle,[m
+[32m+[m[32m            .shape-square {[m
+[32m+[m[32m                transform: scale(0.6);[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+\ No newline at end of file[m
